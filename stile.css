@@ -116,6 +116,7 @@ section.invito::after { content: ""; position: absolute; top: 0; bottom: 0; righ
 .testo { max-width: 720px; }
 .testo h1 { font-size: 2rem; }
 .testo h2 { font-size: 1.25rem; margin-top: 32px; }
+.testo h3 { font-size: 1.05rem; margin-top: 20px; }
 
 /* piede */
 footer { padding: 52px 0 36px; background: var(--chiaro); border-top: 4px solid; border-image: linear-gradient(90deg, var(--viola), var(--blu), var(--azzurro)) 1; color: var(--tenue); font-size: 15px; }
